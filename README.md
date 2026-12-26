@@ -1,3 +1,5 @@
+![Network Sniffer · ONCILLA Night Lab](docs/brand/cover.jpg)
+
 ![Python](https://img.shields.io/badge/Python-3.11-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
